@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XO Game — Tic-Tac-Toe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-container">
+    <header class="game-header">
+      <h1>XO Game</h1>
+      <p id="status" class="status" aria-live="polite">Player X's turn</p>
+    </header>
+
+    <section class="scoreboard" aria-label="Scoreboard">
+      <div class="score-card score-x">
+        <span class="score-label">Player X</span>
+        <strong id="score-x" class="score-value">0</strong>
+      </div>
+      <div class="score-card score-draw">
+        <span class="score-label">Draws</span>
+        <strong id="score-draw" class="score-value">0</strong>
+      </div>
+      <div class="score-card score-o">
+        <span class="score-label">Player O</span>
+        <strong id="score-o" class="score-value">0</strong>
+      </div>
+    </section>
+
+    <section class="board" id="board" role="grid" aria-label="Tic-Tac-Toe Board">
+      <button type="button" class="cell" data-index="0" aria-label="Cell 1"></button>
+      <button type="button" class="cell" data-index="1" aria-label="Cell 2"></button>
+      <button type="button" class="cell" data-index="2" aria-label="Cell 3"></button>
+      <button type="button" class="cell" data-index="3" aria-label="Cell 4"></button>
+      <button type="button" class="cell" data-index="4" aria-label="Cell 5"></button>
+      <button type="button" class="cell" data-index="5" aria-label="Cell 6"></button>
+      <button type="button" class="cell" data-index="6" aria-label="Cell 7"></button>
+      <button type="button" class="cell" data-index="7" aria-label="Cell 8"></button>
+      <button type="button" class="cell" data-index="8" aria-label="Cell 9"></button>
+    </section>
+
+    <footer class="controls">
+      <button type="button" id="restart-btn" class="btn btn-primary">Restart Round</button>
+      <button type="button" id="reset-scores-btn" class="btn btn-secondary">Reset Scores</button>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
